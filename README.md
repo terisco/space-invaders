@@ -32,38 +32,38 @@ Escolha uma das opções abaixo:
 
 **Opção 2 — Node.js**
 
-npx serve .
+    npx serve .
 
 Depois acesse o endereço mostrado no terminal (geralmente `http://localhost:3000`).
 
 **Opção 3 — Python**
 
-python3 -m http.server 8000
+    python3 -m http.server 8000
 
 Acesse `http://localhost:8000`.
 
 ## 📁 Estrutura do projeto
 
-space-invaders-main/
-├── index.html              # Estrutura da página e telas (start / game over / HUD)
-├── .editorconfig           # Padrões de formatação do código
-└── src/
-    ├── index.js            # Loop principal do jogo, eventos e regras
-    ├── style.css            # Estilos das telas e HUD
-    ├── assets/
-    │   ├── audios/          # Efeitos sonoros (tiro, hit, explosão, próximo nível)
-    │   └── images/          # Sprites (nave, invasor, motor)
-    ├── classes/
-    │   ├── Grid.js          # Grade de invasores (posicionamento e movimento em bloco)
-    │   ├── Invader.js       # Invasor individual (desenho, tiro, colisão)
-    │   ├── Obstacle.js      # Obstáculos destrutíveis
-    │   ├── Particle.js      # Partículas das explosões
-    │   ├── Player.js        # Nave do jogador (movimento, animação do motor, tiro)
-    │   ├── Projectile.js    # Projéteis (do jogador e dos invasores)
-    │   ├── SoundEffects.js  # Gerenciamento de sons
-    │   └── Star.js          # Estrelas de fundo (parallax)
-    └── utils/
-        └── constants.js     # Constantes globais (caminhos de assets, estados do jogo)
+    space-invaders-main/
+    ├── index.html              # Estrutura da página e telas (start / game over / HUD)
+    ├── .editorconfig           # Padrões de formatação do código
+    └── src/
+        ├── index.js            # Loop principal do jogo, eventos e regras
+        ├── style.css           # Estilos das telas e HUD
+        ├── assets/
+        │   ├── audios/         # Efeitos sonoros (tiro, hit, explosão, próximo nível)
+        │   └── images/         # Sprites (nave, invasor, motor)
+        ├── classes/
+        │   ├── Grid.js         # Grade de invasores (posicionamento e movimento em bloco)
+        │   ├── Invader.js      # Invasor individual (desenho, tiro, colisão)
+        │   ├── Obstacle.js     # Obstáculos destrutíveis
+        │   ├── Particle.js     # Partículas das explosões
+        │   ├── Player.js       # Nave do jogador (movimento, animação do motor, tiro)
+        │   ├── Projectile.js   # Projéteis (do jogador e dos invasores)
+        │   ├── SoundEffects.js # Gerenciamento de sons
+        │   └── Star.js         # Estrelas de fundo (parallax)
+        └── utils/
+            └── constants.js    # Constantes globais (caminhos de assets, estados do jogo)
 
 ## ✨ Funcionalidades
 
